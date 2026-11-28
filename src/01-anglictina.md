@@ -15,11 +15,11 @@ Na Fakultě humanitních studií Univerzity Karlovy jsem absolvovala jazykovou z
 
 Studovala jsem též na **zahraniční univerzitě** v&nbsp;angličtině, pracovala jsem v&nbsp;**Irsku** a&nbsp;ve **Velké Británii**.
 
-Cena jedné standardní individuální lekce je **450 Kč/45min**.
+Cena jedné standardní individuální lekce je **470 Kč/45min**.
 
 **Výuka je možná i online. Učíte se z domova, bez dojíždění – pohodlně a efektivně.**
 
-Cena výuky pro dvojice je **300 Kč/45min za osobu**.
+Cena výuky pro dvojice je **350 Kč/45min za osobu**.
 
 Cena pro skupiny je stanovena dohodou.
 
