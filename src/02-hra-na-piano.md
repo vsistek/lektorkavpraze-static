@@ -21,6 +21,6 @@ Po zvládnutí základů je možné přidat do repertoáru i&nbsp;**skladby či 
 
 **Výuka může probíhat u mě i online.**
 
-Cena jedné standardní lekce je **450 Kč/45min.**
+Cena jedné standardní lekce je **470 Kč/45min.**
 
-Cena pro dvojice je **300 Kč/45min. za osobu.**
+Cena pro dvojice je **350 Kč/45min. za osobu.**
